@@ -1,0 +1,5 @@
+# réglages personnels : contiennent le code du groupe et une clé
+*_reglages.json
+*.json.tmp
+captures_radio/
+__pycache__/
